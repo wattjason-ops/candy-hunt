@@ -1,0 +1,88 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #add8e6; /* This is the Hex code for Light Blue */
+    color: #222; /* Changed text to dark grey so you can read it on light blue */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    overflow: hidden;
+}
+
+.overlay {
+    text-align: center;
+    background: rgba(0,0,0,0.9);
+    padding: 40px;
+    border-radius: 20px;
+    border: 3px solid #ffcc00;
+}
+
+.hidden { display: none !important; }
+
+#game-container {
+    width: 90vw;
+    max-width: 800px;
+    text-align: center;
+}
+
+.scoreboard {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.player-box {
+    padding: 10px 20px;
+    border-radius: 10px;
+    background: #444;
+}
+
+.player-box.active {
+    background: #ffcc00;
+    color: #000;
+    font-weight: bold;
+    transform: scale(1.1);
+}
+
+#room-canvas {
+    position: relative;
+    width: 100%;
+    border: 5px solid white;
+    border-radius: 10px;
+    line-height: 0;
+}
+
+#room-img {
+    width: 100%;
+    height: auto;
+    border-radius: 5px;
+}
+
+.hotspot {
+    position: absolute;
+    background: rgba(255, 255, 255, 0.1); /* Slightly visible for testing, change to 0 to hide */
+    cursor: pointer;
+    border-radius: 50%;
+}
+
+.hotspot:hover {
+    background: rgba(255, 255, 255, 0.3);
+}
+
+.controls {
+    margin-top: 15px;
+}
+
+button {
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    background: #ffcc00;
+    border: none;
+    border-radius: 5px;
+    margin: 5px;
+}
+
+button:hover { background: #ffaa00; }

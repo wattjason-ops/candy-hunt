@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sibling Candy Hunt</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="start-screen" class="overlay">
+        <h1>🍬 Candy Hunt Adventure</h1>
+        <div class="input-group">
+            <input type="text" id="p1-name" placeholder="Player 1 Name" value="Aidan">
+            <input type="text" id="p2-name" placeholder="Player 2 Name" value="Freya">
+        </div>
+        <button onclick="startGame()">Start Game</button>
+    </div>
+
+    <div id="game-container" class="hidden">
+        <div class="scoreboard">
+            <div id="p1-score-card" class="player-box active">
+                <span id="display-p1-name">Aidan</span>: <span id="p1-score">0</span>/5
+            </div>
+            <div id="status-msg">Aidan's Turn!</div>
+            <div id="p2-score-card" class="player-box">
+                <span id="display-p2-name">Freya</span>: <span id="p2-score">0</span>/5
+            </div>
+        </div>
+
+        <div id="room-canvas">
+            <img id="room-img" src="living-room.jpeg" alt="Room">
+            <div id="hotspot-layer"></div>
+        </div>
+
+        <div class="controls">
+            <button onclick="changeRoom('living-room')">Living Room</button>
+            <button onclick="changeRoom('freya-room')">Freya's Room</button>
+            <button onclick="changeRoom('aidan-room')">Aidan's Room</button>
+        </div>
+    </div>
+
+    <div id="win-screen" class="overlay hidden">
+        <h2 id="winner-text">Aidan Wins!</h2>
+        <button onclick="location.reload()">Play Again</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
